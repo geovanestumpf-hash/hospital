@@ -8,14 +8,16 @@ GEOVANE - Internação e alta (INTERNACAO)
 
 from dados import estado, valor_internacao
 from quartos import verificar_quarto_disponivel, listar_vagas
-from paciente import validar_numero_quarto
+from paciente import validar_numero_quarto, preencher_dados_paciente
 
 
 def internacao():
     listar_vagas()
     numero = validar_numero_quarto()
 
+
     if verificar_quarto_disponivel(numero):
+        paciente = preencher_dados_paciente()
         estado["total_internacoes"] += 1
         estado["internados_atualmente"] += 1
         estado["valor_internacoes"] += valor_internacao
