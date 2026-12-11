@@ -24,7 +24,9 @@ estado = {
 from dados import (estado,valor_consulta_pediatria,valor_consulta_geral,especialidade_pediatria)
 from paciente import preencher_dados_paciente
 
-def consulta_ambulatorial():
+valor = 0.0
+
+def consulta_ambulatorial(valor = valor):
     
     paciente = preencher_dados_paciente()
     
@@ -36,10 +38,9 @@ def consulta_ambulatorial():
     else:
         valor = valor_consulta_geral
         
-estado["total_consultas"] += 1
-estado["pessoas_consultadas"] += 1
-estado["valor_consultas"] += valor
+    estado["total_consultas"] += 1
+    estado["pessoas_consultadas"] += 1
+    estado["valor_consultas"] += valor
 
 
 print(f"Consultas cadastradas valor: R${valor:.2f}")
-
