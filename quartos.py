@@ -2,13 +2,6 @@ from dados import estado
 
 quartos = estado["quartos"]
 
-quartos[0] = True
-quartos[1] = True
-quartos[2] = True
-quartos[3] = True
-quartos[7] = True
-quartos[9] = True
-
 
 def verificar_quarto_disponivel(numero):
     return not quartos[numero - 1]
@@ -25,7 +18,7 @@ def verificar_quartos_ocupados():
     return ocupados, desocupados
 
 
-def exibir_status_quartos():
+def listar_quartos():
     print("\nLista de quartos para internação:\n")
     for i in range(len(quartos)):
         if (i + 1) < 10:
@@ -38,7 +31,8 @@ def exibir_status_quartos():
             print(f"Quarto nº {n} - Livre")
 
 
-exibir_status_quartos()
-ocupados, desocupados = verificar_quartos_ocupados()
-print(f"Quartos ocupados: {ocupados}")
-print(f"Quartos desocupados: {desocupados}")
+def listar_vagas():
+    ocupados, desocupados = verificar_quartos_ocupados()
+    print("\nLista de quartos ocupados e desocupados:\n")
+    print(f"Quartos ocupados: {ocupados}")
+    print(f"Quartos desocupados: {desocupados}")
