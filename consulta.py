@@ -24,13 +24,13 @@ estado = {
 from dados import (estado,valor_consulta_pediatria,valor_consulta_geral,especialidade_pediatria)
 from paciente import preencher_dados_paciente
 
-valor = 0.0
 
-def consulta_ambulatorial(valor = valor):
+
+def consulta_ambulatorial(valor):
     
     paciente = preencher_dados_paciente()
     
-    especialidade = paciente["especialidade"]
+    especialidade = paciente["especialidade"].lower()
     
     if especialidade == especialidade_pediatria:
         valor = valor_consulta_pediatria
