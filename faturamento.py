@@ -27,5 +27,3 @@ def faturamento():
     print("\nFaturamento total:\n")
     print(tabela.to_string(index=False, justify="center"))
     print()
-
-faturamento()
