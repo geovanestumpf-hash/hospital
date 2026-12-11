@@ -1,6 +1,7 @@
 from dados import estado
 import pandas as pd
 
+
 def faturamento():
     num_consultas = estado["total_consultas"]
     num_internacoes = estado["total_internacoes"]
@@ -8,21 +9,19 @@ def faturamento():
     total_internacoes = estado["valor_internacoes"]
     total_geral = total_consultas + total_internacoes
 
-    tabela = pd.DataFrame(
-        {
-            "Tipo": ["Consultas", "Internações", "Total geral"],
-            "Quantidade": [
-                num_consultas,
-                num_internacoes,
-                num_consultas + num_internacoes,
-            ],
-            "Valor": [
-                f"R$ {total_consultas:.2f}",
-                f"R$ {total_internacoes:.2f}",
-                f"R$ {total_geral:.2f}",
-            ],
-        }
-    )
+    tabela = pd.DataFrame({
+        "Tipo": ["Consultas", "Internações", "Total geral"],
+        "Quantidade": [
+            num_consultas,
+            num_internacoes,
+            num_consultas + num_internacoes,
+        ],
+        "Valor": [
+            f"R$ {total_consultas:.2f}",
+            f"R$ {total_internacoes:.2f}",
+            f"R$ {total_geral:.2f}",
+        ],
+    })
 
     print("\nFaturamento total:\n")
     print(tabela.to_string(index=False, justify="center"))
