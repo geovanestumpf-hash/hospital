@@ -6,7 +6,7 @@ from faturamento import faturamento
 
 def exibir_menu():
     print("=" * 40)
-    print(" HOSPITAL-XPTO")
+    print(" HOSPITAL XPTO")
     print("=" * 40)
     print("1 - Consulta Ambulatorial")
     print("2 - Internação")
