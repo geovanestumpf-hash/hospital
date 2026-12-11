@@ -1,4 +1,4 @@
-'''
+"""
 GEOVANE - Internação e alta (INTERNACAO)
 • internacao(): verificar se o quarto está livre
 → "Quarto reservado com sucesso!" ou "Quarto Ocupado!"
@@ -7,7 +7,7 @@ GEOVANE - Internação e alta (INTERNACAO)
 
 FUNCAO OBRIGATORIA
 
-'''
+"""
 
 from dados import estado, valor_internacao, total_quartos
 from quartos import verificar_quarto_disponivel, verificar_quartos_ocupados
@@ -25,21 +25,24 @@ from quartos import verificar_quarto_disponivel, verificar_quartos_ocupados
 
 ocupados, desocupados = verificar_quartos_ocupados()
 
+
 def internacao():
     numero = int(input(f"Digite o número do quarto de 1 a {total_quartos}: "))
     if verificar_quarto_disponivel(numero):
         estado["total_internacoes"] += 1
         estado["internados_atualmente"] += 1
         estado["valor_consultas"] += valor_internacao
-        estado["quartos"][numero-1] = True
-        
+        estado["quartos"][numero - 1] = True
+
         print("Quarto Reservado com Sucesso!")
     else:
         print("Quarto Ocupado!")
-    print(f"Total de internações: {estado["total_internacoes"]}")
+    print(f"Total de internações: {estado['total_internacoes']}")
+
 
 internacao()
 
+
 def alta_hospitalar():
-    
+
     estado["internados_atualmente"] -= 1
