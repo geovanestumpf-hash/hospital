@@ -8,6 +8,7 @@ estado = {
     "quartos": [False] * total_quartos,
     "pacientes_quartos": {},
     "total_consultas": 0,
+    "pessoas_consultadas": 0,
     "valor_consultas": 0.0,
     "total_internacoes": 0,
     "internados_atualmente": 0,
