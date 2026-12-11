@@ -24,4 +24,6 @@ def verificar_quartos_ocupados(quartos=quartos):
     return ocupados, desocupados
 
 
-variavel = verificar_quartos_ocupados()
+ocupados, desocupados = verificar_quartos_ocupados()
+print(f"Quartos ocupados: {ocupados}")
+print(f"Quartos desocupados: {desocupados}")
